@@ -87,6 +87,7 @@ Way To Build Serverless Apps](https://cn.serverless.com/)
 - [ConvoExport - Export a single ChatGPT or Claude conversation to Markdown, DOCX, or PDF locally in Microsoft Edge, with no account or upload](https://microsoftedge.microsoft.com/addons/detail/akkapiafnelednmcejjeihoggdccbhle)
 - [aiclip - Free browser-local long-video clipper (MP4/WebM/MOV to 9:16/1:1/16:9) using Web Audio RMS peaks and optional Canvas scene-cut detection, plus copy-ready desktop FFmpeg commands; no uploads, signup, or watermark](https://clippingaifree.com/)
 - [A7s Builder - MIT-licensed, wish-driven AI product generator and SaaS starter built on TanStack Start and Cloudflare Workers (D1, R2, Queues, Containers, cf CLI), with modular auth, Stripe/Dodo/Waffo billing, 8 built-in languages, and A7s Analytics integration](https://github.com/A7s-AI/a7s-builder)
+- [Overdrive Lab Agent - Hosted MCP connector to draft, review, schedule and measure social posts from compatible AI apps, with a paid per-brand plan](https://overdrivelab.com/agents)
 
 ## Contributing
 Feel free to PR
